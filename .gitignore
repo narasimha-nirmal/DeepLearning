@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+.env
+venv/
+
+# Large dataset files (auto-downloaded on first run)
+graph-neural-networks/dataset/
+neural-network-from-scratch/FashionMNIST/
